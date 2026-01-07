@@ -779,5 +779,3 @@ I treated this as a **production-ready portfolio piece**, not a rushed coding te
 ---
 
 **Built with ❤️ by a Senior Frontend Engineer**
-
-*Questions? Check [ARCHITECTURE.md](./ARCHITECTURE.md) for deep dives into implementation details.*
